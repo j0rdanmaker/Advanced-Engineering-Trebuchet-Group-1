@@ -1,2 +1,4 @@
 # Advanced-Engineering-Trebuchet-Group-1
-Trebuchet project for my Advanced Engineering class
+A trebuchet project for my Advanced Engineering class
+
+## First Design Idea
